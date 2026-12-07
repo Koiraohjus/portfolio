@@ -110,8 +110,8 @@ https://github.com/Koiraohjus/k-ohjus-automation
 
 ### K-Ohjus Automation Oy
 
-- LinkedIn: *Add company page*
-- Facebook: *Add company page*
+- LinkedIn: https://www.linkedin.com/company/k-ohjus-automation
+- Facebook: https://www.facebook.com/profile.php?id=61588033148076
 - GitHub: https://github.com/Koiraohjus
 
 ---
