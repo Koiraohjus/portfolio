@@ -1,8 +1,8 @@
 # K-Ohjus Automation Oy
 
-Full Stack -kehitystä pienyrityksille.
+Modern Web Applications, Automation Solutions, and Full-Stack Development.
 
-## Osaaminen
+## Skills
 
 - React
 - TypeScript
@@ -12,20 +12,21 @@ Full Stack -kehitystä pienyrityksille.
 - Docker
 - GitHub Actions
 
-## Projektit
+## Projects
 
 ### Marketplace App
 
-Torimainen verkkopalvelu, jossa käyttäjät voivat:
+A full-stack marketplace platform where users can:
 
-- Rekisteröityä
-- Kirjautua
-- Luoda ilmoituksia
-- Muokata omia ilmoituksia
-- Poistaa omia ilmoituksia
-- Merkitä tuotteita myydyiksi
+- Register an account
+- Sign in securely
+- Create listings
+- Edit their own listings
+- Delete their own listings
+- Mark listings as sold
+- Exchange messages with other users
 
-Teknologiat:
+**Technologies**
 
 - React
 - TypeScript
@@ -33,35 +34,41 @@ Teknologiat:
 - PostgreSQL
 - Docker
 
-### Etusivu
+### Home Page
 
 ![Marketplace Home](screenshots/marketplace/home.png)
 
-### Omat ilmoitukset
+### My Listings
 
 ![My Listings](screenshots/marketplace/my-listings.png)
 
-### Viestit
+### Messages
 
 ![Messages](screenshots/marketplace/messages.png)
 
-### Luo ilmoitus
+### Create Listing
 
 ![Create Listing](screenshots/marketplace/create-listing.png)
 
-### GitHub
+### Source Code
 
-https://github.com/Koiraohjus/marketplace-app.git
+https://github.com/Koiraohjus/marketplace-app
 
-### K-Ohjus Automation full-stack verkkosivut
+---
 
-K-Ohjus Automation Oy verkkosivut.
+### K-Ohjus Automation Website
 
-- Yrityksen tiedot
-- Tilaukset
-- Tilauksienhallnta
+Company website and business management platform.
 
-Teknologiat:
+Features:
+
+- Company information
+- Customer contact form
+- Order management
+- Administration dashboard
+- Audit logging
+
+**Technologies**
 
 - React
 - TypeScript
@@ -69,34 +76,18 @@ Teknologiat:
 - PostgreSQL
 - Docker
 
-### Etusivu
+### Homepage
 
 ![Homepage](screenshots/k-ohjus-automation/homepage.png)
 
-### Yhteydenottolomake
+### Contact Form
 
 ![Contact Form](screenshots/k-ohjus-automation/contact-form.png)
 
-### Admin
+### Admin Dashboard
 
 ![Admin Dashboard](screenshots/k-ohjus-automation/admin-dashboard.png)
 
-### Audit log
+### Audit Log
 
-![Audit Log](screenshots/k-ohjus-automation/audit-log.png)
-
-### GitHub
-
-https://github.com/Koiraohjus/k-ohjus-automation.git
-
-### Tulossa
-
-- DevOps-labra
-- Automaatioratkaisut
-- Yrityssivustot
-
-## Yhteystiedot
-
-LinkedIn: [lisää myöhemmin]
-
-GitHub: https://github.com/Koiraohjus
+![Audit Log](screenshots/k-ohjus-automation/audit
