@@ -90,4 +90,32 @@ Features:
 
 ### Audit Log
 
-![Audit Log](screenshots/k-ohjus-automation/audit
+![Audit Log](screenshots/k-ohjus-automation/audit-log.png)
+
+### Source Code
+
+https://github.com/Koiraohjus/k-ohjus-automation
+
+---
+
+## Coming Soon
+
+- DevOps Lab
+- Automation Solutions
+- Business Websites
+- CI/CD Projects
+- Infrastructure as Code
+
+## Contact
+
+### K-Ohjus Automation Oy
+
+- LinkedIn: *Add company page*
+- Facebook: *Add company page*
+- GitHub: https://github.com/Koiraohjus
+
+---
+
+Building practical software solutions for small businesses.
+
+
