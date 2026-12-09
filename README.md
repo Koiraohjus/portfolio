@@ -31,6 +31,7 @@ A full-stack marketplace platform where users can:
 - React
 - TypeScript
 - Node.js
+- Next.js
 - PostgreSQL
 - Docker
 
