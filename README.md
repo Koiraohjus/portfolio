@@ -7,6 +7,7 @@ Modern Web Applications, Automation Solutions, and Full-Stack Development.
 - React
 - TypeScript
 - Node.js
+- Next.js
 - Express
 - PostgreSQL
 - Docker
